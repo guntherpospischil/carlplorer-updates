@@ -3,6 +3,55 @@
     <channel>
         <title>CARLplorer</title>
         <item>
+            <title>1.0.0-beta.4</title>
+            <pubDate>Sat, 28 Nov 2026 21:29:34 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# CARLplorer 1.0.0 Beta 4
+
+- **Datum:** 28.11.2026
+- **Version:** 1.0.0-beta.4 (Build 5)
+
+Die vierte Beta bringt ein eigenes App-Symbol. Wer eine frühere Beta installiert hat, erhält Beta 4 über „Nach
+Updates suchen …“ im App-Menü. Als Beta fragt CARLplorer den Beta-Kanal ab und erhält damit auch weitere Betas und
+später CARLplorer 1.0.
+
+## Neu in Beta 4
+
+- CARLplorer hat ein eigenes Symbol: ein weißer Ordner mit Pfeilen auf Blau, im Dock, im Finder und im
+  App-Umschalter.
+
+## Inhalt
+
+Die Beta hat den vollen Funktionsumfang von CARLplorer 1.0, einem Dateimanager für macOS:
+
+- Navigation mit Verlauf, Adressleiste, Navigationsbereich, Tabs und zwei Tastaturprofilen (macOS und Windows).
+- Acht Ansichten mit Vorschau, Quick Look und Gruppieren; Suche während der Eingabe mit Abfragesyntax.
+- Kopieren, Verschieben und Umbenennen mit Rückgängig und Konfliktblatt; Archive wie Ordner öffnen und entpacken.
+- Home, Galerie, „Dieser Mac“, Netzwerk, Einstellungen, Informationsfenster, VoiceOver, Deutsch und Englisch.
+
+## Bekannte Einschränkungen
+
+- Der Finder bleibt der Dateimanager des Systems; Schreibtisch, Dock und andere Apps öffnen Ordner weiter im Finder.
+- Ordner mit sehr vielen Objekten scrollen nicht ganz flüssig, und der Speicher wächst in langen Sitzungen an.
+- Rechteänderungen an fremden Objekten fragen nach dem Administratorpasswort; die Abfrage nennt „osascript“.
+- Die App ist nicht notarisiert; den ersten Start erlaubt man unter *Systemeinstellungen › Datenschutz & Sicherheit*
+  mit „Dennoch öffnen“.
+
+## Installation
+
+Wer eine frühere Beta nutzt, aktualisiert über „Nach Updates suchen …“. Für eine neue Installation:
+
+1. Das ZIP entpacken und `CARLplorer.app` in den Ordner *Programme* bewegen; eine ältere Version dabei ersetzen.
+2. Beim ersten Start blockiert Gatekeeper die App, weil sie nicht notarisiert ist. Sie wird unter
+   *Systemeinstellungen › Datenschutz & Sicherheit* mit „Dennoch öffnen“ freigegeben.
+]]></description>
+            <enclosure url="https://github.com/guntherpospischil/carlplorer-updates/releases/download/v1.0.0-beta.4/CARLplorer-1.0.0-beta.4.zip" length="3375838" type="application/octet-stream" sparkle:edSignature="Q4mPFgNDVwkZI35RyIiO4DdIfgMnswHNM7QXTyDon3ShSvENZVlf1YgFcBDRA26/KG5JGi3GHE0YgqMl8D7FBg=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.3</title>
             <pubDate>Sat, 28 Nov 2026 21:05:20 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>

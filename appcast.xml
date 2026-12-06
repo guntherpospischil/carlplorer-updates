@@ -3,6 +3,58 @@
     <channel>
         <title>CARLplorer</title>
         <item>
+            <title>1.0.0-beta.6</title>
+            <pubDate>Sun, 06 Dec 2026 17:32:31 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# CARLplorer 1.0.0 Beta 6
+
+- **Datum:** 06.12.2026
+- **Version:** 1.0.0-beta.6 (Build 7)
+
+Die sechste Beta verbessert die Spaltenbreiten der Detailansicht. Wer eine frühere Beta installiert hat, erhält Beta 6
+über „Nach Updates suchen …“ im App-Menü. Als Beta fragt CARLplorer den Beta-Kanal ab und erhält damit auch weitere
+Betas und später CARLplorer 1.0.
+
+## Neu in Beta 6
+
+- In der Detailansicht füllt die Spalte „Name“ jetzt immer den Platz bis zum rechten Rand. Wird das Fenster schmaler
+  und wieder breiter, stehen die Spalten wieder wie vorher; die übrigen Spaltenbreiten ändern sich mit dem Fenster
+  nicht mehr. Ist das Fenster zu schmal, erscheint ein waagrechter Rollbalken.
+- Gespeichert werden nur Spaltenbreiten, die man selbst einstellt, auch in Ordnern ohne gespeicherte Ansicht. Die
+  Breite von „Name“ ergibt sich aus dem Fenster und ist nicht mehr von Hand einstellbar.
+
+## Inhalt
+
+Die Beta hat den vollen Funktionsumfang von CARLplorer 1.0, einem Dateimanager für macOS:
+
+- Navigation mit Verlauf, Adressleiste, Navigationsbereich, Tabs und zwei Tastaturprofilen (macOS und Windows).
+- Acht Ansichten mit Vorschau, Quick Look und Gruppieren; Suche während der Eingabe mit Abfragesyntax.
+- Kopieren, Verschieben und Umbenennen mit Rückgängig und Konfliktblatt; Archive wie Ordner öffnen und entpacken.
+- Home, Galerie, „Dieser Mac“, Netzwerk, Einstellungen, Informationsfenster, VoiceOver, Deutsch und Englisch.
+
+## Bekannte Einschränkungen
+
+- Der Finder bleibt der Dateimanager des Systems; Schreibtisch, Dock und andere Apps öffnen Ordner weiter im Finder.
+- Ordner mit sehr vielen Objekten scrollen nicht ganz flüssig, und der Speicher wächst in langen Sitzungen an.
+- Rechteänderungen an fremden Objekten fragen nach dem Administratorpasswort; die Abfrage nennt „osascript“.
+- Die App ist nicht notarisiert; den ersten Start erlaubt man unter *Systemeinstellungen › Datenschutz & Sicherheit*
+  mit „Dennoch öffnen“.
+
+## Installation
+
+Wer eine frühere Beta nutzt, aktualisiert über „Nach Updates suchen …“. Für eine neue Installation:
+
+1. Das ZIP entpacken und `CARLplorer.app` in den Ordner *Programme* bewegen; eine ältere Version dabei ersetzen.
+2. Beim ersten Start blockiert Gatekeeper die App, weil sie nicht notarisiert ist. Sie wird unter
+   *Systemeinstellungen › Datenschutz & Sicherheit* mit „Dennoch öffnen“ freigegeben.
+]]></description>
+            <enclosure url="https://github.com/guntherpospischil/carlplorer-updates/releases/download/v1.0.0-beta.6/CARLplorer-1.0.0-beta.6.zip" length="3377055" type="application/octet-stream" sparkle:edSignature="mJoPPZsI/meXKNi2fJVUI+nG9arWZkYqR6NWafsUdOhV7YcRRtf6XIXqPjLqoTOeBg/onnRSOAElpNwja5gUCQ=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.5</title>
             <pubDate>Sun, 29 Nov 2026 08:35:37 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>

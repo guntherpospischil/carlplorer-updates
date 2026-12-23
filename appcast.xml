@@ -3,6 +3,62 @@
     <channel>
         <title>CARLplorer</title>
         <item>
+            <title>1.0.0-beta.8</title>
+            <pubDate>Wed, 23 Dec 2026 12:22:55 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# CARLplorer 1.0.0 Beta 8
+
+- **Datum** 23.12.2026
+- **Version** 1.0.0-beta.8 (Build 9)
+
+Beta 8 schützt Dateien beim Kopieren und Zusammenführen von Ordnern. Außerdem lassen sich
+entpackte Dateien nach „Rückgängig“ wiederherstellen, solange sie noch im Papierkorb liegen.
+
+## Neu in Beta 8
+
+**Kopieren und Verschieben**
+
+- Wenn ein Kopiervorgang scheitert, bleibt eine inzwischen am Ziel angelegte Datei erhalten.
+  Bei „Wiederholen“ prüft CARLplorer erneut, ob der Name belegt ist.
+- Beim Zusammenführen behandelt CARLplorer einen Ordner namens `.DS_Store` wie andere Ordner.
+  Sein Inhalt bleibt erhalten.
+
+**Rückgängig und Wiederholen**
+
+- Wurde eine Datei durch eine andere mit demselben Namen ersetzt, bricht CARLplorer den Schritt ab,
+  damit die neue Datei unangetastet bleibt.
+- „Rückgängig“ stellt auch leere Quellordner wieder her, die beim Zusammenführen entfernt wurden.
+  „Wiederholen“ lässt Ordner stehen, in denen inzwischen neue Dateien liegen.
+
+**Archive**
+
+- Wer während des Entpackens „Einfügen“ wählt und dann etwas anderes kopiert oder ausschneidet,
+  fügt die neue Auswahl nicht versehentlich am vorherigen Ziel ein.
+- „Wiederholen“ holt entpackte Dateien aus dem Papierkorb zurück. Nach dem Leeren des Papierkorbs
+  oder einer endgültigen Löschung ist das nicht mehr möglich.
+
+## Bekannte Einschränkungen
+
+- Der Finder bleibt der Dateimanager des Systems. Schreibtisch, Dock und andere Apps öffnen Ordner weiter im Finder.
+- In sehr großen Ordnern kann das Scrollen ruckeln. In langen Sitzungen steigt der Speicherbedarf.
+- Bei Rechteänderungen an fremden Objekten nennt die Passwortabfrage „osascript“.
+- Die App ist signiert, aber nicht notarisiert.
+
+## Installation
+
+Wer eine frühere Beta nutzt, wählt „Nach Updates suchen …“ im App-Menü.
+
+Für eine neue Installation das ZIP entpacken und `CARLplorer.app` in den Ordner *Programme* bewegen.
+Blockiert macOS den ersten Start, lässt sich die App unter *Systemeinstellungen › Datenschutz & Sicherheit*
+mit „Dennoch öffnen“ freigeben.
+]]></description>
+            <enclosure url="https://github.com/guntherpospischil/carlplorer-updates/releases/download/v1.0.0-beta.8/CARLplorer-1.0.0-beta.8.zip" length="3429627" type="application/octet-stream" sparkle:edSignature="j7430xzyTqN9DKqHdKLhZQF2jkN+PP6P34R8GkuNbtVnvYxnhrfoPUtCCVjHikRloIFBaJnmI9Fbd2BIMcN0Ag=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.7</title>
             <pubDate>Wed, 23 Dec 2026 11:34:32 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>

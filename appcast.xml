@@ -3,6 +3,75 @@
     <channel>
         <title>CARLplorer</title>
         <item>
+            <title>1.0.0-beta.7</title>
+            <pubDate>Wed, 23 Dec 2026 11:34:32 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# CARLplorer 1.0.0 Beta 7
+
+- **Datum:** 23.12.2026
+- **Version:** 1.0.0-beta.7 (Build 8)
+
+Die siebte Beta behebt Fehler aus einer Durchsicht der ganzen App, vor allem bei Rückgängig, Umbenennen und Ansichten.
+Wer eine frühere Beta installiert hat, erhält Beta 7 über „Nach Updates suchen …“ im App-Menü. Als Beta fragt
+CARLplorer den Beta-Kanal ab und erhält damit auch weitere Betas und später CARLplorer 1.0.
+
+## Neu in Beta 7
+
+**Rückgängig und Papierkorb**
+
+- Rückgängig funktioniert auch auf Volumes ohne Papierkorb, etwa vielen SMB-Freigaben: Leere neue Ordner, Aliase und
+  symbolische Links werden gelöscht. Vor dem endgültigen Löschen von Kopien fragt CARLplorer nach.
+- Lässt sich beim Verschieben die Quelle nicht löschen und überspringt man das, kann man die Kopie am Ziel jetzt
+  widerrufen, sofern die Quelle noch vollständig ist.
+- „Zurücklegen“ verwechselt Objekte gleichen Namens im Papierkorb nicht mehr.
+
+**Dateivorgänge**
+
+- Ein Ordner lässt sich zusammen mit Objekten darin umbenennen, löschen und verschieben.
+- Beim Umbenennen mehrerer Suchtreffer sind gleiche Namen in verschiedenen Ordnern erlaubt.
+- Eine Namenskollision beim Kopieren hinterlässt keinen unvollständigen Ordner mehr.
+- Beendet man CARLplorer während des Komprimierens, bleibt kein unvollständiges Archiv zurück.
+
+**Ansichten und Informationen**
+
+- Eine geänderte Ansicht wird auch dann gespeichert, wenn man sie direkt nach dem Öffnen eines Ordners ändert oder
+  gleich danach den Ordner wechselt.
+- Geänderte Ordnersymbole und Miniaturen erscheinen sofort; der Navigationsbereich zeigt beim erneuten Aufklappen den
+  aktuellen Inhalt.
+- Das Informationsfenster behält noch nicht gesicherte Eingaben beim Wechsel zwischen Fenstern und Apps.
+
+## Inhalt
+
+Die Beta hat den vollen Funktionsumfang von CARLplorer 1.0, einem Dateimanager für macOS:
+
+- Navigation mit Verlauf, Adressleiste, Navigationsbereich, Tabs und zwei Tastaturprofilen (macOS und Windows).
+- Acht Ansichten mit Vorschau, Quick Look und Gruppieren; Suche während der Eingabe mit Abfragesyntax.
+- Kopieren, Verschieben und Umbenennen mit Rückgängig und Konfliktblatt; Archive wie Ordner öffnen und entpacken.
+- Home, Galerie, „Dieser Mac“, Netzwerk, Einstellungen, Informationsfenster, VoiceOver, Deutsch und Englisch.
+
+## Bekannte Einschränkungen
+
+- Der Finder bleibt der Dateimanager des Systems; Schreibtisch, Dock und andere Apps öffnen Ordner weiter im Finder.
+- Ordner mit sehr vielen Objekten scrollen nicht ganz flüssig, und der Speicher wächst in langen Sitzungen an.
+- Rechteänderungen an fremden Objekten fragen nach dem Administratorpasswort; die Abfrage nennt „osascript“.
+- Die App ist nicht notarisiert; den ersten Start erlaubt man unter *Systemeinstellungen › Datenschutz & Sicherheit*
+  mit „Dennoch öffnen“.
+
+## Installation
+
+Wer eine frühere Beta nutzt, aktualisiert über „Nach Updates suchen …“. Für eine neue Installation:
+
+1. Das ZIP entpacken und `CARLplorer.app` in den Ordner *Programme* bewegen; eine ältere Version dabei ersetzen.
+2. Beim ersten Start blockiert Gatekeeper die App, weil sie nicht notarisiert ist. Sie wird unter
+   *Systemeinstellungen › Datenschutz & Sicherheit* mit „Dennoch öffnen“ freigegeben.
+]]></description>
+            <enclosure url="https://github.com/guntherpospischil/carlplorer-updates/releases/download/v1.0.0-beta.7/CARLplorer-1.0.0-beta.7.zip" length="3416563" type="application/octet-stream" sparkle:edSignature="zZaHQ1AagN/ChnthHkDxgBMyg5FfNrgBRSjYju3reJmP9AiLwuUy9H8j1xYvD0U3HwCm7rnSlAinJc4O/QEQBQ=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.6</title>
             <pubDate>Sun, 06 Dec 2026 17:32:31 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
